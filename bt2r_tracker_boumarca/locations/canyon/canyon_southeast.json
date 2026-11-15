@@ -10,7 +10,7 @@
           {
             "name": "Ghost",
             "item_count": 1,
-            "access_rules": ["gem:10"]
+            "access_rules": ["$can_craft_jar|Ghost, gem:10"]
           }
         ],
         "map_locations": [
