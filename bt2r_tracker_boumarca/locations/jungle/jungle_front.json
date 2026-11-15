@@ -5,7 +5,7 @@
     "access_rules": [
       "@Eastern Overworld, $can_craft_jar|Health", 
       "@Eastern Overworld, flippers",
-      "@Dark Woods Front, grapplehook"
+      "@Dark Woods Front"
     ],
     "children": [
       {
