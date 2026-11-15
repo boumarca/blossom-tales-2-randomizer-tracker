@@ -23,7 +23,7 @@
           {
             "name": "Chest",
             "item_count": 1,
-            "access_rules": ["bow", "grapplehook"]
+            "access_rules": ["bow"]
           }
         ],
         "map_locations": [
