@@ -36,7 +36,7 @@
           }
         ],
         "map_locations": [
-          { "map": "overworld", "x": 230, "y": 830 }
+          { "map": "overworld", "x": 230, "y": 803 }
         ]
       },
       {
@@ -64,7 +64,7 @@
           }
         ],
           "map_locations": [
-            { "map": "overworld", "x": 162, "y": 840 }
+            { "map": "overworld", "x": 223, "y": 841 }
         ]
       }
     ]
