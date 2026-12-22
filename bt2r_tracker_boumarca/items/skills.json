@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Whirldwind Combat skill",
+    "type": "toggle",
+    "img": "images/items/skill01.png",
+    "codes": "Whirldwind"
+  },
+  {
+    "name": "Jump Slash Combat skill",
+    "type": "toggle",
+    "img": "images/items/skill02.png",
+    "codes": "JumpSlash"
+  },
+  {
+    "name": "Sword Dash Combat skill",
+    "type": "toggle",
+    "img": "images/items/skill03.png",
+    "codes": "SwordDash"
+  },
+  {
+    "name": "Orb Blast Combat skill",
+    "type": "toggle",
+    "img": "images/items/skill04.png",
+    "codes": "OrbBlast"
+  },
+  {
+    "name": "OrbBlast of the Wise",
+    "type": "toggle",
+    "img": "images/items/song_grandpahint.png",
+    "codes": "songgrandpahint"
+  }
+]
