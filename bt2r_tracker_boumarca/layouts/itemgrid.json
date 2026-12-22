@@ -90,6 +90,16 @@
                             [ "songopensesame", "songwakeup", "songsummonballoon" ],
                             [ "songcallhorse", "songgrandpahint" ]
                         ]
+                    },
+                    {
+                        "type": "itemgrid",
+                        "h_alignment": "center",
+                        "margin": "0,5,5,5",
+                        "item_margin": "-5",
+                        "item_size": 48,
+                        "rows": [
+                            [ "Whirldwind", "JumpSlash", "SwordDash","OrbBlast" ]
+                        ]
                     }
                 ]
             },
@@ -158,6 +168,27 @@
                         "rows": [
                             [ "heartpiece", "fullheart", "crystal" ],
                             [ "", "goldkey", "" ]
+                        ]
+                    },
+                    {
+                        "type": "itemgrid",
+                        "h_alignment": "center",
+                        "margin": "0,5,5,5",
+                        "item_margin": "-8",
+                        "item_size": 48,
+                        "rows": [
+                            [ "songopensesame", "songwakeup", "songsummonballoon" ],
+                            [ "songcallhorse", "songgrandpahint" ]
+                        ]
+                    },
+                    {
+                        "type": "itemgrid",
+                        "h_alignment": "center",
+                        "margin": "0,5,5,5",
+                        "item_margin": "-5",
+                        "item_size": 48,
+                        "rows": [
+                            [ "Whirldwind", "JumpSlash", "SwordDash","OrbBlast" ]
                         ]
                     }
                 ]

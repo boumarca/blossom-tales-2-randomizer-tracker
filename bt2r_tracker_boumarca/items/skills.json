@@ -22,11 +22,5 @@
     "type": "toggle",
     "img": "images/items/skill04.png",
     "codes": "OrbBlast"
-  },
-  {
-    "name": "OrbBlast of the Wise",
-    "type": "toggle",
-    "img": "images/items/song_grandpahint.png",
-    "codes": "songgrandpahint"
   }
 ]
