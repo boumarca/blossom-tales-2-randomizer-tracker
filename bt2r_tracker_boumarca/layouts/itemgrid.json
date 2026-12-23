@@ -90,7 +90,13 @@
                             [ "songopensesame", "songwakeup", "songsummonballoon" ],
                             [ "songcallhorse", "songgrandpahint" ]
                         ]
-                    },
+                    }                    
+                ]
+            },
+            {
+                "type":"array",
+                "orientation": "vertical",
+                "content": [
                     {
                         "type": "itemgrid",
                         "h_alignment": "center",
@@ -98,7 +104,10 @@
                         "item_margin": "-5",
                         "item_size": 48,
                         "rows": [
-                            [ "Whirldwind", "JumpSlash", "SwordDash","OrbBlast" ]
+                            [ "Whirldwind" ],
+                            [ "JumpSlash" ],
+                            [ "SwordDash" ],
+                            [ "OrbBlast" ]
                         ]
                     }
                 ]
@@ -180,7 +189,13 @@
                             [ "songopensesame", "songwakeup", "songsummonballoon" ],
                             [ "songcallhorse", "songgrandpahint" ]
                         ]
-                    },
+                    }
+                ]
+            },
+            {
+                "type" : "array",
+                "orientation": "vertical",
+                "content": [
                     {
                         "type": "itemgrid",
                         "h_alignment": "center",
@@ -188,7 +203,10 @@
                         "item_margin": "-5",
                         "item_size": 48,
                         "rows": [
-                            [ "Whirldwind", "JumpSlash", "SwordDash","OrbBlast" ]
+                            [ "Whirldwind" ],
+                            [ "JumpSlash" ],
+                            [ "SwordDash" ],
+                            [ "OrbBlast" ]
                         ]
                     }
                 ]
