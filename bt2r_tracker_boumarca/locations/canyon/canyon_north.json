@@ -17,24 +17,28 @@
           { "map": "overworld", "x": 93, "y": 482 }
         ]
       },
-	  {
+	    {
         "name": "Dojo Master",
         "sections": [
           {
             "name": "Skill 01",
-            "item_count": 1
+            "item_count": 1,
+            "access_rules": ["scroll:1"]
           },
           {
             "name": "Skill 02",
-            "item_count": 1
+            "item_count": 1,
+            "access_rules": ["scroll:2"]
           },
           {
             "name": "Skill 03",
-            "item_count": 1
+            "item_count": 1,
+            "access_rules": ["scroll:3"]
           },
           {
             "name": "Skill 04",
-            "item_count": 1
+            "item_count": 1,
+            "access_rules": ["scroll:4"]
           }
         ],
         "map_locations": [
